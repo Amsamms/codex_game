@@ -1,0 +1,35 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+#gameCanvas {
+    display: block;
+    background: #222;
+    cursor: crosshair;
+}
+
+#overlay {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+    font-size: 14px;
+}
+
+#healthContainer {
+    width: 200px;
+    height: 15px;
+    background: #555;
+    margin-top: 5px;
+}
+
+#healthBar {
+    height: 100%;
+    background: #0f0;
+    width: 100%;
+}
